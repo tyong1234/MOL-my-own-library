@@ -8,7 +8,7 @@
 
 ## Render 배포 3단계
 
-1. **저장소 연결** — [Render](https://render.com) 로그인 후 **New → Blueprint**를 고르고 이 GitHub 저장소(`tyong1234/mol-library`)를 연결합니다. 루트의 `render.yaml`이 자동으로 인식됩니다.
+1. **저장소 연결** — [Render](https://render.com) 로그인 후 **New → Blueprint**를 고르고 이 GitHub 저장소(`tyong1234/MOL-my-own-library`)를 연결합니다. 루트의 `render.yaml`이 자동으로 인식됩니다.
    (Blueprint 대신 **New → Web Service**로 직접 만들어도 됩니다. 그 경우 Runtime은 Python, Build Command는 `pip install -r requirements.txt`, Start Command는 `gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 60` 입니다.)
 2. **무료 플랜 확인 후 배포** — 인스턴스 타입은 **Free**를 선택하고 **Deploy**를 누릅니다. 첫 배포는 도서 데이터 용량 때문에 1~3분 정도 걸릴 수 있습니다.
 3. **링크 공유** — 배포가 끝나면 `https://mol-library.onrender.com` 형태의 주소가 나옵니다. 이 주소를 친구에게 보내면 바로 접속·가입·이용할 수 있습니다.
