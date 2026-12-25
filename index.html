@@ -2847,6 +2847,7 @@ svg.icon {
 <script src="books-more-11.js"></script>
 <script src="books-more-12.js"></script>
 <script src="books-more-13.js"></script>
+<script src="books-more-14.js"></script>
 <script>
 // Categories
 const INTERESTS = [
@@ -3819,6 +3820,7 @@ function inferNovelGenres(b) {
   mergeList(window.MORE_BOOKS11);
   mergeList(window.MORE_BOOKS12);
   mergeList(window.MORE_BOOKS13);
+  mergeList(window.MORE_BOOKS14);
   for (const b of BOOKS) {
     b.novel_genres = inferNovelGenres(b);
   }

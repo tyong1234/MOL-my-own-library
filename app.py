@@ -244,7 +244,7 @@ init_db()
 @app.get("/api/load")
 def load():
     # Return only static/non-private metadata so load stays safe on view-only links
-    return jsonify(ok=True, book_count=43157, auth_enabled=True)
+    return jsonify(ok=True, book_count=44158, auth_enabled=True)
 
 
 @app.get("/api/ranking")
